@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دخول | مشهد الغروب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="scene">
+        <div class="sun" id="sun"></div>
+        
+        <div class="form-box" id="formBox">
+            
+            <div class="form-content" id="loginForm">
+                <h2>تسجيل الدخول</h2>
+                <input type="text" placeholder="اسم المستخدم">
+                <input type="password" placeholder="كلمة المرور">
+                <button class="main-btn">دخول</button>
+                <p class="toggle-text">ليس لديك حساب؟ <span onclick="showRegister()">إنشاء حساب جديد</span></p>
+            </div>
+
+            <div class="form-content hidden" id="registerForm">
+                <h2>إنشاء حساب جديد</h2>
+                <input type="text" placeholder="الاسم الكامل">
+                <input type="email" placeholder="البريد الإلكتروني">
+                <input type="password" placeholder="كلمة المرور">
+                <button class="main-btn">تسجيل</button>
+                <p class="toggle-text">لديك حساب بالفعل؟ <span onclick="showLogin()">تسجيل الدخول</span></p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
